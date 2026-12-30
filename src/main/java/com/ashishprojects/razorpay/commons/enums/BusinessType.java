@@ -1,0 +1,16 @@
+package com.ashishprojects.razorpay.commons.enums;
+
+public enum BusinessType {
+LLP,
+    PROPRIETORSHIP,
+    PARTNERSHIP,
+    PRIVATE_LIMITED,
+    PUBLIC_LIMITED,
+    SOLE_PROPRIETORSHIP,
+    LIMITED_LIABILITY_PARTNERSHIP,
+    COOPERATIVE_SOCIETY,
+    TRUST,
+    NON_PROFIT_ORGANIZATION,
+    GOVERNMENT_AGENCY,
+    OTHER
+}

@@ -1,0 +1,16 @@
+package com.ashishprojects.razorpay.commons.enums;
+
+public enum PaymentEvent {
+    AUTHOTIZE_ATTEMPT,
+    AUTHOTIZE_SUCCESS,
+    AUTHOTIZE_FAILURE,
+    CAPTURE_ATTEMPT,
+    CAPTURE_SUCCESS,
+    CAPTURE_FAILURE,
+    REFUND_INITIATED,
+    REFUND_COMPLETED,
+    REFUND_FAILED,
+    SETTLED,
+    CANCEL,
+    CAPTURE_TIMEOUT
+}
